@@ -1,6 +1,12 @@
 # Hello World, I'm Abhilash Uppunuthala 👋
 
 <p align="center">
+  <a href="https://abhilash0201.github.io/Abhilash-Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-FF8C42?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio Website" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=24&pause=1000&color=FF8C42&width=435&lines=AI+%2F+Machine+Learning+Engineer;GenAI+%26+Agentic+AI+Architect;Time-Series+Forecasting+Specialist" alt="Typing SVG" />
 </p>
 
@@ -8,11 +14,11 @@
 
 ### 🌌 About Me
 
-I am an **Artificial Intelligence & Machine Learning Engineer** specializing in predictive model design, time-series forecasting, and building agentic AI architectures. Currently, as an AI Apprentice at **TGSRTC**, I engineer end-to-end machine learning pipelines to model complex municipal transit behaviors and predict passenger densities.
+I am an **Artificial Intelligence & Machine Learning Engineer** specializing in deploying predictive systems, optimizing time-series forecasting engines, and architecting agentic workflows. As an AI Apprentice at **TGSRTC**, I design and operationalize machine learning pipelines that model transit density behaviors to support real-time resource scheduling decisions.
 
-- 🚀 Currently working on: Deployed time-series passenger demand forecasting models using optimized XGBoost pipelines.
-- 🧠 Research Interests: Agentic AI workflows, LLM alignment, cognitive RAG pipelines, and deep neural architectures.
-- ⚡ Fun fact: I enjoy designing custom real-time inference simulations & interactive web interfaces.
+- 🚀 **Current Focus**: Designing end-to-end XGBoost pipelines and time-series feature engineering configurations.
+- 🧠 **Architectural Expertise**: Multi-model classifiers, Agentic AI orchestration (n8n, LangChain), and custom operational Streamlit dashboards.
+- ✉️ **Reach Out**: Open for collaboration on high-performance AI deployments, predictive analytics systems, and GenAI applications.
 
 ---
 
@@ -58,22 +64,12 @@ I am an **Artificial Intelligence & Machine Learning Engineer** specializing in 
 
 ---
 
-### 📊 GitHub Activity & Metrics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhilash0201&show_icons=true&theme=calm&bg_color=0d1117&title_color=ff8c42&icon_color=ff8c42&text_color=c9d1d9&border_color=30363d" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash0201&layout=compact&theme=calm&bg_color=0d1117&title_color=ff8c42&text_color=c9d1d9&border_color=30363d" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhilash0201&theme=calm&background=0d1117&ring=ff8c42&fire=ff8c42&currStreakLabel=ff8c42&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub Streak" width="97%" />
-</p>
-
----
-
 ### 📬 Connect with Me
 
 <p align="left">
+  <a href="https://abhilash0201.github.io/Abhilash-Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-FF8C42?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio Website" />
+  </a>
   <a href="https://www.linkedin.com/in/abhilash47/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
